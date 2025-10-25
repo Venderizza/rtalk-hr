@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gray: #1B1B1B;
+  --color-grayblue: #355152;
+  --color-orange: #FF8761;
+  --color-cyan: #99DEE2;
+  --color-green: #B5FF9A;
+  --color-darkblue: #1C3638;
+  --color-darkcyan: #365254;
+
+  --color-lightorange: #FF876150;
+  --color-lightgray: #D9D9D950;
+}
+
+@layer base {
+  body {
+    @apply bg-gray
+  }
+
+  .raleway-medium {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  .raleway-semibold {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  .raleway-bold {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  .raleway-extrabold {
+    font-family: "Raleway", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+  }
+}
+
+@keyframes fadeInOpacity {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@layer components {
+  .grad {
+    @apply absolute w-[205px] h-[205px] left-[277px] top-[-66px] bg-[#10F4FF30] filter-[blur(100.25px)]
+  }
+
+  .grad-bottom {
+    @apply absolute w-full max-w-xl h-[280px] left-0 bottom-0 bg-gradient-to-b from-transparent to-[#99DEE2]
+  }
+
+  .fade-in-opacity {
+    animation: fadeInOpacity 0.5s ease-in-out forwards;
+  }
+}
